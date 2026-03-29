@@ -1,0 +1,11 @@
+{
+  "name": "Invincible",
+  "author": "Robert Kirkman",
+  "chapters": [
+    {
+      "id": "001",
+      "name": "Capítulo 001",
+      "url": "https://raw.githubusercontent.com/ManamiProject/manga-json/main/invincible/001.json"
+    }
+  ]
+}
